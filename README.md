@@ -6,7 +6,7 @@ Wellington Silva © 2026 - swj67@protonmail.com
 ---
 ## 📝 License
 
-See the [`LICENSE` file for details.](https://github.com/wjs67/LeitoraHU20/blob/main/LICENSE)
+See the [`LICENSE`](https://github.com/wjs67/LeitoraHU20/blob/main/LICENSE) file for details.
 
 ## 📞 Support
 
